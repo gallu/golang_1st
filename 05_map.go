@@ -25,6 +25,11 @@ func main() {
 		v, ok = harr["dummy"]
 		fmt.Println(v, ok)
 
+		// 無い要素をむき身で扱うと？
+		// 怒られはしないぽい。多分「その型のzero値」が入る？
+		v = harr["dummy"]
+		fmt.Println("dummy", v)
+
 		// 要素の削除
 		delete(harr, "key")
 		v, ok = harr["key"]

@@ -68,7 +68,7 @@ func main() {
 			Age: 123,
 		}
 		// ダイレクトでも埋め込み名はさんでもどっちでもいける
-		fmt.Println(f.Id, f.HogeBase.Id)
+		fmt.Println(f.Id, f.HogeBase.Id, f.Age)
 
 		b := &Bar{
 			HogeBase: HogeBase{
@@ -81,6 +81,6 @@ func main() {
 		// 名前が競合すると「埋め込んでない」ほうが優先っぽい(仕様だと思うんだが、どうなんかねぇ?)
 		fmt.Println(b.Id, b.Name)
 		// 指定すればそれは当然「埋め込んだ側」が使われる
-		fmt.Println(b.HogeBase.Id, b.HogeBase.Name)
+		fmt.Println(b.HogeBase.Id, b.HogeBase.Name, b.Name2)
 	}
 }

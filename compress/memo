@@ -1,0 +1,6 @@
+man man > man.txt
+zstd  man.txt
+
+go mod tidy
+
+
