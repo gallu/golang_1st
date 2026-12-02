@@ -32,10 +32,14 @@ func main() {
 	{
 		s := "1,2,3,4,5"
 		awk := strings.Split(s, ",")
-		fmt.Println(awk)
+		fmt.Printf("%+v %v \n", awk, len(awk))
 
 		s2 := strings.Join(awk, "_")
 		fmt.Println(s2)
+
+		// 「ない」split
+		awk2 := strings.Split(s, "-")
+		fmt.Printf("%+v %v \n", awk2, len(awk2))
 	}
 	// 蛇をアッパーキャメルに
 	{
